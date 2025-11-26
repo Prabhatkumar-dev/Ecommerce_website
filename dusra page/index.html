@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>DMD Clothings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#fff8f3;
+    --accent:#264653;     
+    --accent-2:#e76f51;    
+    --muted:#6b6b6b;
+    --card:#ffffff;
+    --glass: rgba(255,255,255,0.7);
+    --radius:18px;
+    --container:1200px;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+    background: linear-gradient(180deg, #fff 0%, #fff8f3 100%);
+    color:#102a43;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+  }
+
+  .wrap{max-width:var(--container);margin:0 auto;padding:36px 20px;}
+
+ #tagline{
+    height: 5%;
+    display: flex;
+    background: linear-gradient(90deg, #8a4e25, #321b0a);
+    color: rgb(240, 239, 239);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#tagline h1{
+    font-size: 1.3vw;
+    font-weight: 700;
+    align-items: center;
+    justify-content: center;
+}
+#navbar{
+    height: 10%;
+    display: flex;
+    
+    justify-content: space-between;
+    border-bottom:0.8px solid rgba(106, 103, 103, 0.427) ;
+}
+#navbar #left{
+    width: 20vw;
+    height: 100%;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+    
+}
+#navbar #left #ltop{
+   
+height: 70%;
+width: 100%;
+font-size:22px;
+font-weight: 600;
+display: flex;
+align-items: end;
+justify-content: center;
+ font-family: monument; 
+
+}
+#navbar #left h6{
+   margin:0;
+}
+#navbar #left #lbottom{
+height: 30%;
+display: flex;
+
+justify-content: center;
+width: 100%;
+font-size:14px;
+letter-spacing: 0.3vw; 
+ font-family: monument;
+
+}
+
+#navbar #right{
+   width: 40vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-right: 20px;
+     
+}
+#navbar #right h4{
+font-size: 15px;
+font-weight: 700;
+
+}
+  header.nav{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:16px;padding:8px 0 28px;
+  }
+  .brand{
+    display:flex;align-items:center;gap:12px;font-weight:700;color:var(--accent);
+  }
+  .brand .logo{
+    width:46px;height:46px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:18px;
+  }
+  nav.links{display:flex;gap:18px;align-items:center}
+  nav.links a{color:var(--muted);text-decoration:none;font-weight:600}
+  nav.cta button{background:var(--accent-2);border:none;color:white;padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer}
+
+  /* HERO */
+  .hero{
+    display:grid;
+    grid-template-columns: 1fr 460px;
+    gap:36px;
+    align-items:center;
+    margin-top:8px;margin-bottom:36px;
+  }
+  .hero-left h1{
+    font-size:40px;margin:0 0 12px;line-height:1.03;color:#14243b;
+  }
+  .eyebrow{display:inline-block;padding:6px 10px;background:linear-gradient(90deg,var(--accent-2),#ffb4a2);color:white;border-radius:999px;font-weight:700;font-size:13px;margin-bottom:12px;}
+  .hero-left p{margin:0 0 18px;color:var(--muted);font-size:16px;max-width:64ch}
+  .hero-cta{display:flex;gap:12px;align-items:center}
+  .btn{
+    padding:12px 18px;border-radius:12px;border:none;font-weight:700;cursor:pointer;
+    box-shadow: 0 10px 30px rgba(38,70,83,0.08);
+  }
+  .btn.primary{background:var(--accent);color:white}
+  .btn.ghost{background:transparent;border:2px solid rgba(16,42,67,0.06);color:var(--accent);}
+
+  /* product card */
+  .product-card{
+    background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.7));
+    border-radius:24px;padding:28px;display:flex;flex-direction:column;align-items:center;gap:14px;
+    box-shadow: 0 12px 30px rgba(16,42,67,0.06);
+    position:relative;overflow:visible;
+  }
+  .product-image img{
+    width:250px;height:250px;border-radius:24px;background:
+      radial-gradient(circle at 30% 20%, rgba(231,111,81,0.14), transparent 20%),
+      linear-gradient(180deg,#fff 0%, #fff6f0 100%);
+    display:flex;align-items:center;justify-content:center;font-size:48px;font-weight:800;color:var(--accent-2);
+    border:1px solid rgba(16,42,67,0.04);
+    transform:translateY(-8px);
+  }
+  .preview{
+    display: flex;
+    justify-content: space-evenly;
+  }
+  .preview img{
+    width: 30px;
+    border: 0.2px solid black;
+  }
+  .price{font-size:22px;font-weight:800;color:var(--accent)}
+  .small{font-size:13px;color:var(--muted)}
+
+  /* FEATURES */
+  .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:36px 0}
+  .feature{
+    background:var(--card);padding:18px;border-radius:14px;box-shadow:0 8px 22px rgba(16,42,67,0.04);
+    display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(16,42,67,0.03)
+  }
+  .f-ico{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent-2),#ffd8cb);display:flex;align-items:center;justify-content:center;font-weight:800;color:white}
+  .f-content .f-title{font-weight:700;margin-bottom:6px}
+  .f-content .f-sub{color:var(--muted);font-size:14px}
+
+  .strip{display:flex;gap:12px;align-items:center;padding:14px;background:linear-gradient(90deg,#fff,rgba(255,240,235,0.6));border-radius:12px;border:1px solid rgba(231,111,81,0.08);margin-bottom:28px}
+  .pill{background:rgba(38,70,83,0.06);padding:8px 10px;border-radius:999px;font-weight:700;color:var(--accent);font-size:13px}
+
+  
+
+.heading h1 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #5A2E0E;
+}
+
+.tags {
+    display: flex;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+.tags span {
+    padding: 8px 16px;
+    margin: 10px;
+    border-radius: 12px;
+    background: #fff4d0;
+    font-size: 14px; font-weight: 700;
+    border: 1px solid #e5d6a3;
+}
+.simple { color : #ca8eff;}
+.joyful {  color:#b428be;  }
+.vibrant { background: #ca8eff; color: rgb(192, 23, 23); }
+.premium { background: #e8edf5; color: goldenrod}
+
+.slider-box {
+    width: 80%;
+    margin: auto;
+    padding: 25px;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #8a4e25, #321b0a);
+    color: white;
+    margin-bottom: 40px;
+}
+.slider-box h2 { margin-bottom: 6px; font-size: 20px; }
+.slider-box p { font-size: 13px; opacity: 0.9; }
+
+.round-imgs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+.round-imgs img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+
+.cards {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+
+.card {
+    background: #f4d6b0;
+    padding: 20px;
+    border-radius: 16px;
+    text-align: left;
+    color: #4a2b14;
+}
+.card.dark {
+    background: #5c331b;
+    color: #f8e7d0;
+}
+.card h3 {
+    margin: 0 0 8px;
+}
+.card p {
+    font-size: 14px;
+}
+.card a {
+    font-size: 13px;
+    color: #8a4e25;
+}
+.card.dark a {
+    color: #ffcf91;
+}
+
+
+.info {
+    margin: 10px 0;
+    font-size: 12px;
+}
+.stars {
+    margin: 10px 0;
+    font-size: 20px;
+    color: gold;
+}
+.stars span {
+    background: #fff7da;
+    padding: 4px 10px;
+    border-radius: 20px;
+    color: #5a2e0e;
+}
+.card.dark .stars span {
+    background: #7a4b26;
+    color: #ffe6ba;
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.load-btn {
+    margin: 40px auto;
+    padding: 12px 22px;
+    background: #4a2b14;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+footer{
+    width: 100%;
+    position: absolute;
+    background-color: black;
+    color: white;
+    padding: 108px 0 30px ;
+    border-top-left-radius: 120px;
+    font-size: 13px;
+    line-height: 20px;
+}
+#roww{
+    width: 85%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin: auto;
+}
+.coll{
+    flex-basis: 30%;
+    padding: 10px;
+
+}
+.logo{
+    width: 80px;
+    margin-bottom: 30px;
+    border-radius: 50%;
+}
+.coll h3{
+width: fit-content;
+margin-bottom: 40px;
+margin-top: 100px;
+position: relative;
+}
+.email{
+    width: fit-content;
+    border-bottom: 1px solid #ccc;
+    margin: 20px 0;
+}
+ul li{
+    list-style: none;
+    margin-bottom: 12px; 
+}
+ul li a{
+    text-decoration: none;
+    color: white;
+}
+.coll .icon img{
+    width: 35px;
+    border-radius: 50%;
+    margin: 7px;
+}
+.coll .icon p{
+    font-width: 700;
+}
+
+  
+  @media (max-width:980px){
+    .hero{grid-template-columns:1fr;gap:20px}
+    .product-image{width:220px;height:220px; margin-bottom: 20px;}
+    .features{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:620px){
+    .features{grid-template-columns:1fr}
+    nav.links{display:none}
+    footer{flex-direction:column;gap:12px;align-items:flex-start}
+    #navbar #right{
+        display: none;
+    }
+  }
+
+
+  .muted{color:var(--muted)}
+  .center{text-align:center}
+</style>
+</head>
+<body>
+    <div id="tagline">
+            <h1>Flat 50% OFF with every order ! Free Shipping on Orders above 999 .</h1>
+        </div>
+     <div id="navbar">
+            <div id="left">
+                    <div id="ltop"><h6></h6>DMD</div>
+                    <div id="lbottom"><h6> CLOTHING</h6></div>
+            </div>
+            <div id="right">
+                 <h4>SHOP</h4>
+                 <h4>RESOURCES</h4>
+                 <h4>ABOUT US</h4>
+            </div>
+           
+        </div>     
+  <div class="wrap">
+    
+    <header class="nav">
+      <div class="brand">
+        <div class="logo">FO</div>
+        <div>
+          <div style="font-size:15px">Lycra Pants</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:2px">Formal Trouser</div>
+        </div>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:16px">
+        <nav class="links">
+          <a href="#Shop">Shop </a>
+          <a href="#Quality">Quality</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="nav-cta nav-cta">
+          <button class="cta btn primary">Buy Now</button>
+        </div>
+      </div>
+    </header>
+
+
+    <section class="hero" aria-label="Product hero">
+      <div class="hero-left">
+        <div class="eyebrow">New Edition • Limited Stocks</div>
+        <h1>Lycra Cotton Strechable Plain Formal Trousers Office Wear For Men's</h1>
+        <p>Gibbonte brings you Men's Casual Trousers, perfect addition to your everyday wardrobe. Crafted and designed with durable and good quality cloth.</p>
+        <div class="hero-cta">
+          <button class="btn primary">Buy — ₹799</button>
+          <button class="btn ghost">Learn more</button>
+        </div>
+
+        <div style="margin-top:18px;display:flex;gap:10px;align-items:center">
+          <div style="display:flex;gap:8px;align-items:center">
+            <div style="font-weight:800;font-size:18px;color:var(--accent)">4.8</div>
+            <div class="muted"> (1.2k reviews) </div>
+          </div>
+          <div style="margin-left:18px" class="muted">Free shipping over ₹999 • 30-day returns</div>
+        </div>
+      </div>
+
+      <div class="product-card" aria-hidden="false">
+        <div class="product-image" role="img" aria-label="Bottle mockup"><img src="./utils/main1.webp"  id="imagebox" alt=""></div>
+        <div class="center">
+            <div class="preview">
+                <img src="./utils/CharcoalBlack3-1764068896062.webp" alt="" onclick="clickme(this)">
+                <img src="./utils/CharcoalBlack4-1764068895409.webp" alt="" onclick="clickme(this)">
+                <img src="./utils/main1.webp" alt="" onclick="clickme(this)">
+                <img src="./utils/CharcoalBlack5-1764068894754.webp" alt="" onclick="clickme(this)">
+                <img src="./utils/CharcoalBlack6-1764068897951.webp" alt="" onclick="clickme(this)">
+            </div>
+          <div class="price">₹799 <span style="font-weight:400;font-size:13px;color:var(--muted)">only</span></div>
+          <div class="small">Strechable • durable • 100% Cotton</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" aria-label="Features">
+      <div class="feature">
+        <div class="f-ico">A</div>
+        <div class="f-content">
+          <div class="f-title">Strechable</div>
+          <div class="f-sub">Perfect fit for all the body types.</div>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="f-ico">B</div>
+        <div class="f-content">
+          <div class="f-title">100% Cotton</div>
+          <div class="f-sub">Crafted with pure , breathable cotton quality cloth.</div>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="f-ico">C</div>
+        <div class="f-content">
+          <div class="f-title">Best Stiched</div>
+          <div class="f-sub">Crafted from premium cloth , these trousers are designed for durability, breathability and all the comfort.</div>
+        </div>
+      </div>
+    </section>
+
+   
+    <div class="strip" id="feature">
+      <div class="pill">Fabric Quality</div>
+      <div class="pill">Color</div>
+      <div class="pill">Perfect Fit</div>
+      <div class="pill">Stylish</div>
+      <div style="margin-left:auto;color:var(--muted);font-weight:700">Trusted by 500+ Customers</div>
+    </div>
+
+
+<section class="heading">
+    <h1>What Our Customers Say . </h1>
+    
+</section>
+
+<div class="tags">
+    <span class="simple">Simple Looks</span>
+    <span>Classic Feel</span>
+    <span class="joyful">Breathable cloth</span>
+    <span class="vibrant">Vibrant color</span>
+    <span class="premium">Premium Feel</span>
+</div>
+
+<div class="slider-box">
+    <h2>Customer Reviews</h2>
+    <p>Real stories from happy customers</p>
+
+</div>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>“Perfect Fit”</h3>
+        <p>It fits to my body perfectly , excited for the partyy tonightt...</p>
+        <a href="#">Read more…</a>
+        <div class="info">
+            <span>30 Jun 2025 • Prabhat, India</span>
+        </div>
+        <div class="stars">★★★★★ <span>5⭐</span></div>
+        <div class="meta">
+            <div><strong>SIZE</strong><br>Small</div>
+            <div><strong>CUSTOMER</strong><br>New</div>
+        </div>
+    </div>
+
+    <div class="card dark">
+        <h3>“Surprisingly Good Quality”</h3>
+        <p>This trouser has been crafted with cool patterns and design , gives formal and old money look..</p>
+        <a href="#">Read more…</a>
+        <div class="info">
+            <span>13 Jul 2025 • Prabhu, India</span>
+        </div>
+        <div class="stars">★★★★★ <span>5⭐</span></div>
+        <div class="meta">
+            <div><strong>SIZE</strong><br>Medium</div>
+            <div><strong>CUSTOMER</strong><br>Regular</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>“Just what I needed!”</h3>
+        <p>Perfect fitting , cloth quality , design , pattern and feels .. This must be in your wardrobe.</p>
+        <a href="#">Read more…</a>
+        <div class="info">
+            <span>01 November 2025 • Ramu, Hyderabad</span>
+        </div>
+        <div class="stars">★★★★★ <span>5⭐</span></div>
+        <div class="meta">
+            <div><strong>SIZE</strong><br>Large</div>
+            <div><strong>CUSTOMER</strong><br>New</div>
+        </div>
+    </div>
+
+    <div class="card dark">
+        <h3>“Mind Blowing Purchase ”</h3>
+        <p>Very good product . Worth for money . Breathable and strechable material…</p>
+        <a href="#">Read more…</a>
+        <div class="info">
+            <span>18 May 2025 • Alex, Cochin</span>
+        </div>
+        <div class="stars">★★★★★ <span>5⭐</span></div>
+        <div class="meta">
+            <div><strong>SIZE</strong><br>Extra Large</div>
+            <div><strong>CUSTOMER</strong><br>New</div>
+        </div>
+    </div>
+
+
+    <div class="card dark">
+        <h3>“Best Purchase  ”</h3>
+        <p>Great Product .Worth for money . Breathable and strechable material…</p>
+        <a href="#">Read more…</a>
+        <div class="info">
+            <span>18 May 2025 • Alex, Cochin</span>
+        </div>
+        <div class="stars">★★★★★ <span>5⭐</span></div>
+        <div class="meta">
+            <div><strong>SIZE</strong><br>Extra Large</div>
+            <div><strong>CUSTOMER</strong><br>New</div>
+        </div>
+    </div>
+    <div class="card">
+        <h3>“Perfect Fit”</h3>
+        <p>It fits to my body perfectly , excited for the partyy tonightt...</p>
+        <a href="#">Read more…</a>
+        <div class="info">
+            <span>30 Jun 2025 • Prabhat, India</span>
+        </div>
+        <div class="stars">★★★★★ <span>5⭐</span></div>
+        <div class="meta">
+            <div><strong>SIZE</strong><br>Small</div>
+            <div><strong>CUSTOMER</strong><br>New</div>
+        </div>
+    </div>
+</div>
+
+<button class="load-btn">Show More Reviews</button>
+
+
+   
+  </div>
+   <footer>
+   <div id="roww">
+    <div class="coll">
+        <img src="./utils/sss.jpg" class="logo">
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolor nam sequi provident aperiam sed iste voluptatibus velit doloremque impedit natus soluta facere laborum non corporis, quos ratione. Adipisci, eius beatae.</p>
+    </div>
+    <div class="coll">
+        <h3>Office</h3>
+        <p>ANDHERI ROAD</p>
+        <p>WEST MUMBAI , PUNE , BANGALORE</p>
+        <p class="email">prabhat.dev0108@gmail.com</p>
+        <h4>+91 9899738478</h4>
+    </div>
+    <div class="coll">
+        <h3>Links</h3>
+        <p>Home</p>
+        <p>About Us</p>
+        <p>Services</p>
+        <p>Contact Us</p>
+        <p>Lets Collab</p>
+    </div>
+    <div class="coll">
+
+        <div class="icon">
+            <p>Connect with us : </p>
+            <img src="./utils/Baixar logotipo preto do whatsapp em fundo transparente.jpeg" alt=""> 
+            <img src="./utils/Instagram Icon.jpeg" alt="">
+            <img src="./utils/sss.jpg" alt="">
+        </div>
+    </div>
+   </div>
+    </footer>
+
+<script>
+ function clickme(smallimg){
+    var fullimg= document.getElementById("imagebox");
+    fullimg.src = smallimg.src;
+ }
+</script>
+</body>
+</html>
